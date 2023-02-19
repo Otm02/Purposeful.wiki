@@ -6,24 +6,17 @@ Endpoint Naming Convention: /api/classname. This lets you have one POST, PUT, GE
 ## Login (Example from 321)
 
 <details> 
-<summary> <b> GET: </b> /login </summary>
+<summary> <b> GET: </b> /login, /login/ </summary>
 
 #### Description
-Login a visitor
+Login an account to the Purposeful app
 
 #### Parameters
-```String username```  a request parameter, the username of the visitor <br>
-```String password```  a request parameter, the password of the visitor
+A custom header is required for authentication with the form: "Notifiaction": "Base ${base64(username:password)}"
 
 #### Return Values
-A VisitorDto
-```json
-{ 
-"balance" : "double",
-"userName": "String",
-"personId": "int",
-"communicationId": "int"
-} 
+A JWT token if the provided username and password matched,
+401 Unauthorized otherwise
 
 ```
 </details>
