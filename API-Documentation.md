@@ -52,7 +52,7 @@ An EmployeeDto
 ## Class Name
 
 <details> 
-<summary> <b> GET: </b> /pathToEndpoint </summary>
+<summary> <b> GET/POST/PUT/DELETE: </b> /pathToEndpoint </summary>
 
 #### Description
 Description of what endpoint does
