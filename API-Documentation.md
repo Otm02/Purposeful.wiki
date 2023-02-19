@@ -61,7 +61,7 @@ Allows someone to register a new regular user account when they are not logged i
 {
     "id": "String",
     "email": "String",
-    "password": null,
+    "password": "",
     "firstname": "String",
     "lastname": "String"
 }
@@ -86,7 +86,7 @@ Allows the owner to register a new moderator account
 {
     "id": "String",
     "email": "String",
-    "password": null,
+    "password": "",
     "firstname": "String",
     "lastname": "String"
 }
