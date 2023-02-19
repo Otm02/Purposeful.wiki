@@ -17,8 +17,6 @@ A custom header is required for authentication with the form: "Notifiaction": "B
 #### Return Values
 A JWT token if the provided username and password matched,
 401 Unauthorized otherwise
-
-```
 </details>
 
 <details> 
