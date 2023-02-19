@@ -54,7 +54,7 @@ An EmployeeDto
 ## App User
 
 <details> 
-<summary> <b> POST: </b> /api/appuser/regular/registration </summary>
+<summary> <b> POST: </b> /api/appuser/regular </summary>
 
 #### Description
 Allows someone to register a new regular user account when they are not logged in
