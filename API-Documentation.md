@@ -49,6 +49,33 @@ An EmployeeDto
 ```
 </details>
 
+## App User
+
+<details> 
+<summary> <b> POST: </b> /api/appuser/regular/registration </summary>
+
+#### Description
+Allows someone to register a new regular user account when they are not logged in
+
+#### Parameters
+```AppUserDto ```  appUserDto - the user to be registered
+* ```String``` email  
+* ```String``` password  
+* ```String``` firstname
+* ```String``` lastname
+
+#### Return Values
+```json
+{
+    "id": "String",
+    "email": "String",
+    "password": null,
+    "firstname": "String",
+    "lastname": "String"
+}
+```
+</details>
+
 ## Class Name
 
 <details> 
