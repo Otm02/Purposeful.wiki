@@ -49,27 +49,23 @@ An EmployeeDto
 ```
 </details>
 
-## Loan
+## Class Name
 
 <details> 
-<summary> <b> GET: </b> /loan/{id} </summary>
+<summary> <b> GET: </b> /pathToEndpoint </summary>
 
 #### Description
-Gets a loan given its id
+Description of what endpoint does
 
 #### Parameters
-```int id```  a path variable, the id of the Loan
+```type parameter```  description of parameter
 
 #### Return Values
-A LoanDto
+The type the object returns. If its a DTO, specify its feild in json format as below
 ```json
 { 
-"exchangeId" : "int",
-"dueDate": "Date", 
-"submittedDate" : "Date", 
-"exchangeStatus" : "ExchangeStatus", 
-"visitorId" : "string", 
-"artefactId" : "int"
+"feildname" : "type",
+"secondFeildname": "type" 
 } 
 ```
 </details>
