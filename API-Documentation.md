@@ -1,7 +1,7 @@
 # API Documentation
 Our project has extensive java documentation that be found in the mmss/javadoc folder, that also describes the way each controller method is RESTfully exposed. The endpoint of every method is described here, with details available under each dropdown. 
 
-Endpoint Naming Convention: \classname. This lets you have one POST, PUT, GET, DELETE. If you need to make it unique, go for classname/detail, where the detail is a noun, not a verb ( no actions :) ). Eg. we could have a post method at appuser/moderator and appuser/regularuser for the appuser controller. 
+Endpoint Naming Convention: /api/classname. This lets you have one POST, PUT, GET, DELETE. If you need to make it unique, go for /api/classname/detail, where the detail is a noun, not a verb ( no actions :) ). Eg. we could have a post method at /api/appuser/moderator and api/appuser/regularuser for the appuser controller. 
 
 ## Login (Example from 321)
 
