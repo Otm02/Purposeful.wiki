@@ -1,7 +1,7 @@
 # API Documentation
 Our project has extensive java documentation that be found in the mmss/javadoc folder, that also describes the way each controller method is RESTfully exposed. The endpoint of every method is described here, with details available under each dropdown. 
 
-## Login
+## Login (Example from 321)
 
 <details> 
 <summary> <b> GET: </b> /login </summary>
