@@ -3,10 +3,9 @@ Our project has extensive java documentation that be found in the mmss/javadoc f
 
 Endpoint Naming Convention: /api/classname. This lets you have one POST, PUT, GET, DELETE. If you need to make it unique, go for /api/classname/detail, where the detail is a noun, not a verb ( no actions :) ). Eg. we could have a post method at /api/appuser/moderator and api/appuser/regularuser for the appuser controller. 
 
-## Login (Example from 321)
-
+## Login
 <details> 
-<summary> <b> GET: </b> /login, /login/ </summary>
+<summary> <b> POST: </b> /login, /login/ </summary>
 
 #### Description
 Login an account to the Purposeful app
@@ -16,14 +15,14 @@ A custom header is required for authentication with the form: "Notifiaction": "B
 
 #### Return Values
 A JWT token if the provided username and password matched,
-401 Unauthorized otherwise
+401 Unauthorized otherwise.
 </details>
 
 <details> 
 <summary> <b> GET: </b> /login/employee </summary>
 
 #### Description
-Login an employee
+Login an employee (Example from 321)
 
 #### Parameters
 ```String username```  a request parameter, the username of the employee <br>
