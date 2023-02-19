@@ -19,10 +19,10 @@ A JWT token if the provided username and password matched,
 </details>
 
 <details> 
-<summary> <b> GET: </b> /login/employee </summary>
+<summary> <b> GET: </b> /login/employee (Example from 321) </summary>
 
 #### Description
-Login an employee (Example from 321)
+Login an employee
 
 #### Parameters
 ```String username```  a request parameter, the username of the employee <br>
