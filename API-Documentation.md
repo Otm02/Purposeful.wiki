@@ -48,3 +48,28 @@ An EmployeeDto
 
 ```
 </details>
+
+## Loan
+
+<details> 
+<summary> <b> GET: </b> /loan/{id} </summary>
+
+#### Description
+Gets a loan given its id
+
+#### Parameters
+```int id```  a path variable, the id of the Loan
+
+#### Return Values
+A LoanDto
+```json
+{ 
+"exchangeId" : "int",
+"dueDate": "Date", 
+"submittedDate" : "Date", 
+"exchangeStatus" : "ExchangeStatus", 
+"visitorId" : "string", 
+"artefactId" : "int"
+} 
+```
+</details>
