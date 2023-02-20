@@ -3,7 +3,9 @@ Our project has extensive java documentation that be found in the mmss/javadoc f
 
 Endpoint Naming Convention: /api/classname. This lets you have one POST, PUT, GET, DELETE. If you need to make it unique, go for /api/classname/detail, where the detail is a noun, not a verb ( no actions :) ). Eg. we could have a post method at /api/appuser/moderator and api/appuser/regularuser for the appuser controller. 
 
-Notes For Controllers: Uses @RequestBody for parameters that are Dtos. Use @RequestParam for parameters that are passed through the url, with /api/classname?parameterName=value
+Notes For Controllers: 
+- Use @RequestBody for parameters that are Dtos 
+- Use @RequestParam for parameters that are passed through the url, with /api/classname?parameterName=value
 
 ## Login
 <details> 
