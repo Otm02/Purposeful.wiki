@@ -96,6 +96,38 @@ Allows the owner to register a new moderator account
 }
 ```
 </details>
+<summary> <b> PUT: </b> /api/appuser/regular</summary>
+
+#### Description
+Allows the Owner, Admin and Regular users to modify the names of the given account
+
+#### Parameters
+```AppUserDto ```  appUserDto - the user to be modified
+* ```String``` email
+* ```String``` firstname
+* ```String``` lastname
+
+#### Return Values
+```json
+{
+    "id": "String",
+    "email": "String",
+    "password": "",
+    "firstname": "String",
+    "lastname": "String"
+}
+``` 
+
+#### Tests
+
+Successful modification:
+<img width="438" alt="Screenshot 2023-02-19 at 10 20 35 PM" src="https://user-images.githubusercontent.com/72216366/220467983-7b756a50-bd31-4e70-a8a6-f0b140b700ff.png">
+
+Test that errors are thrown correctly:
+<img width="990" alt="Screenshot 2023-02-19 at 10 53 42 PM" src="https://user-images.githubusercontent.com/72216366/220467906-0fb03353-7f5c-4055-a02d-9e86350d0633.png">
+<img width="404" alt="Screenshot 2023-02-19 at 10 53 22 PM" src="https://user-images.githubusercontent.com/72216366/220467925-c5d03396-5e7b-41ce-b428-d73a7225dbd8.png">
+
+</details>
 
 ## Class Name
 
