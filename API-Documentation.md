@@ -48,6 +48,29 @@ An EmployeeDto
 ## App User
 
 <details> 
+<summary> <b> GET: </b> /api/appuser/users</summary>
+
+#### Description
+Allows to get all users in the system
+
+#### Return Values
+```json
+{
+    "id": "String",
+    "email": "String",
+    "password": "",
+    "firstname": "String",
+    "lastname": "String"
+}
+```
+
+#### Test:
+
+<img width="397" alt="Screenshot 2023-02-21 at 5 41 29 PM" src="https://user-images.githubusercontent.com/72216366/220475394-156c93cd-bdd0-4df5-8032-97e4dbf9922b.png">
+
+</details>
+
+<details> 
 <summary> <b> POST: </b> /api/appuser/regular </summary>
 
 #### Description
