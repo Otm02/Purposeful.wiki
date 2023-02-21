@@ -123,11 +123,46 @@ Allows the Owner, Admin and Regular users to modify the names of the given accou
 #### Tests
 
 Successful modification:
-<img width="438" alt="Screenshot 2023-02-19 at 10 20 35 PM" src="https://user-images.githubusercontent.com/72216366/220467983-7b756a50-bd31-4e70-a8a6-f0b140b700ff.png">
+<img width="396" alt="Screenshot 2023-02-21 at 5 26 20 PM" src="https://user-images.githubusercontent.com/72216366/220472753-af30000c-07a6-4c29-b3f7-523a02b3ce79.png">
+
 
 Test that errors are thrown correctly:
-<img width="990" alt="Screenshot 2023-02-19 at 10 53 42 PM" src="https://user-images.githubusercontent.com/72216366/220467906-0fb03353-7f5c-4055-a02d-9e86350d0633.png">
-<img width="404" alt="Screenshot 2023-02-19 at 10 53 22 PM" src="https://user-images.githubusercontent.com/72216366/220467925-c5d03396-5e7b-41ce-b428-d73a7225dbd8.png">
+<img width="340" alt="Screenshot 2023-02-21 at 5 26 36 PM" src="https://user-images.githubusercontent.com/72216366/220472798-f84a505f-d902-43fa-8c15-2e919f6b539e.png">
+
+
+</details>
+
+<details>
+<summary> <b> PUT: </b> /api/appuser/regular/password</summary>
+
+#### Description
+Allows the Owner, Admin and Regular users to modify the password of a given account
+
+#### Parameters
+```AppUserDto ```  appUserDto - the user to be modified
+* ```String``` email
+* ```String``` password
+
+#### Return Values
+```json
+{
+    "id": "String",
+    "email": "String",
+    "password": "",
+    "firstname": "String",
+    "lastname": "String"
+}
+``` 
+
+#### Tests
+
+Successful modification:
+<img width="391" alt="Screenshot 2023-02-21 at 5 23 36 PM" src="https://user-images.githubusercontent.com/72216366/220472556-769e4fa7-24ba-4b7e-8789-927fbe3f1af4.png">
+
+Test that errors are thrown correctly:
+<img width="282" alt="Screenshot 2023-02-21 at 5 23 24 PM" src="https://user-images.githubusercontent.com/72216366/220472578-34753c75-75e1-4262-aecf-82f43994edb7.png">
+<img width="971" alt="Screenshot 2023-02-21 at 5 25 40 PM" src="https://user-images.githubusercontent.com/72216366/220472619-67f398ef-6b5b-4d3c-a410-2d6b2d5244fd.png">
+
 
 </details>
 
