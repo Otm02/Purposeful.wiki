@@ -168,6 +168,77 @@ Test that errors are thrown correctly:
 <img width="971" alt="Screenshot 2023-02-21 at 5 25 40 PM" src="https://user-images.githubusercontent.com/72216366/220472619-67f398ef-6b5b-4d3c-a410-2d6b2d5244fd.png">
 </details>
 
+<details>
+<summary> <b> PUT: </b> /api/appuser/moderator</summary>
+
+#### Description
+Allows the Owner and Admin accounts to modify the names of the given moderator account
+
+#### Parameters
+```AppUserDto ```  appUserDto - the user to be modified
+* ```String``` email
+* ```String``` firstname
+* ```String``` lastname
+
+#### Return Values
+```json
+{
+    "id": "String",
+    "email": "String",
+    "password": "",
+    "firstname": "String",
+    "lastname": "String"
+}
+``` 
+
+#### Tests
+
+Successful modification:
+
+
+Test that errors are thrown correctly:
+
+<img width="299" alt="Screenshot 2023-02-21 at 5 33 22 PM" src="https://user-images.githubusercontent.com/72216366/220473906-22a2ddc7-0bde-4f59-927f-0bfd93a04f91.png">
+
+<img width="259" alt="Screenshot 2023-02-21 at 5 34 15 PM" src="https://user-images.githubusercontent.com/72216366/220474051-d2dc3037-1516-43cc-8f88-092a99697355.png">
+
+</details>
+
+<details>
+<summary> <b> PUT: </b> /api/appuser/moderator/password</summary>
+
+#### Description
+Allows the Owner and Admin to modify the password of a moderator account
+
+#### Parameters
+```AppUserDto ```  appUserDto - the moderator to be modified
+* ```String``` email
+* ```String``` password
+
+#### Return Values
+```json
+{
+    "id": "String",
+    "email": "String",
+    "password": "",
+    "firstname": "String",
+    "lastname": "String"
+}
+``` 
+
+#### Tests
+
+Successful modification:
+
+
+Test that errors are thrown correctly:
+
+<img width="264" alt="Screenshot 2023-02-21 at 5 39 09 PM" src="https://user-images.githubusercontent.com/72216366/220474928-64e6b0e3-6085-4f3b-a8e7-0e74a5aa5349.png">
+
+<img width="967" alt="Screenshot 2023-02-21 at 5 39 29 PM" src="https://user-images.githubusercontent.com/72216366/220475039-7dc276bd-efd2-4cf4-aad2-30025f801ce2.png">
+
+</details>
+
 ## Class Name
 
 <details> 
