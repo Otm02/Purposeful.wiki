@@ -123,10 +123,12 @@ Allows the Owner, Admin and Regular users to modify the names of the given accou
 #### Tests
 
 Successful modification:
+
 <img width="396" alt="Screenshot 2023-02-21 at 5 26 20 PM" src="https://user-images.githubusercontent.com/72216366/220472753-af30000c-07a6-4c29-b3f7-523a02b3ce79.png">
 
 
 Test that errors are thrown correctly:
+
 <img width="340" alt="Screenshot 2023-02-21 at 5 26 36 PM" src="https://user-images.githubusercontent.com/72216366/220472798-f84a505f-d902-43fa-8c15-2e919f6b539e.png">
 
 
@@ -157,13 +159,13 @@ Allows the Owner, Admin and Regular users to modify the password of a given acco
 #### Tests
 
 Successful modification:
+
 <img width="391" alt="Screenshot 2023-02-21 at 5 23 36 PM" src="https://user-images.githubusercontent.com/72216366/220472556-769e4fa7-24ba-4b7e-8789-927fbe3f1af4.png">
 
 Test that errors are thrown correctly:
+
 <img width="282" alt="Screenshot 2023-02-21 at 5 23 24 PM" src="https://user-images.githubusercontent.com/72216366/220472578-34753c75-75e1-4262-aecf-82f43994edb7.png">
 <img width="971" alt="Screenshot 2023-02-21 at 5 25 40 PM" src="https://user-images.githubusercontent.com/72216366/220472619-67f398ef-6b5b-4d3c-a410-2d6b2d5244fd.png">
-
-
 </details>
 
 ## Class Name
