@@ -96,6 +96,8 @@ Allows the owner to register a new moderator account
 }
 ```
 </details>
+
+<details>
 <summary> <b> PUT: </b> /api/appuser/regular</summary>
 
 #### Description
