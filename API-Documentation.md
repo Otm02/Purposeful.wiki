@@ -262,10 +262,25 @@ Test that errors are thrown correctly:
 
 </details>
 
+## Idea
+
+<details> 
+<summary> <b> DELETE: </b> /api/idea/{id}</summary>
+
+#### Description
+Remove an idea from the Purposeful App using its id
+
+#### Parameters
+```String```  id: the idea's id
+
+#### Return Values
+A response entity with a message instance and the HttpStatus
+</details>
+
 ## Reaction
 
 <details> 
-<summary> <b> PUT: </b> /reaction</summary>
+<summary> <b> PUT: </b> /api/reaction/react</summary>
 
 #### Description
 React to an idea on the Purposeful App
