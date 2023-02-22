@@ -262,6 +262,33 @@ Test that errors are thrown correctly:
 
 </details>
 
+## Reaction
+
+<details> 
+<summary> <b> PUT: </b> /reaction</summary>
+
+#### Description
+React to an idea on the Purposeful App
+
+#### Parameters
+```reactionDTO```  DTO of the reaction to be added or removed
+* ```Date``` date
+* ```ReactionType``` reactionType
+* ```String``` ideaId
+* ```String``` userId
+
+#### Return Values
+The newly created reaction DTO
+```json
+{ 
+"date" : "Date",
+"reactionType": "ReactionType" ,
+"ideaId": "String" ,
+"userId": "String" 
+} 
+```
+</details>
+
 ## Class Name
 
 <details> 
