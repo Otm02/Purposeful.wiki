@@ -264,6 +264,7 @@ Test that errors are thrown correctly:
 
 ## Idea
 
+<details>
 <summary> <b> DELETE: </b> /api/idea/{id}</summary>
 
 #### Description
