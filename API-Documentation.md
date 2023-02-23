@@ -264,10 +264,6 @@ Test that errors are thrown correctly:
 
 ## Idea
 
-<details> 
-<summary> <b> MODIFY: </b> /api/idea/edit/{id}</summary>
-
-<details>
 <summary> <b> DELETE: </b> /api/idea/{id}</summary>
 
 #### Description
