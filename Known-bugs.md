@@ -1,3 +1,5 @@
+**Before starting to fix a bug, create an issue on GitHub and tag it `bug`, then create a branch for the fix**
+
 # To Be Fixed in Current Sprint
 ## User Story ID017
 As a user, I want to be able to remove any idea that I have previously posted from the Purposeful application so that it no longer exists
