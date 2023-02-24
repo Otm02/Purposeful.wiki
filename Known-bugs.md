@@ -1,4 +1,4 @@
-**Before starting to fix a bug, create an issue on GitHub and tag it `bug`, then create a branch for the fix**
+**Before starting to fix a bug, create an issue on GitHub and tag it `bug`, then create a branch for the fix. This issue should match the task associated with your user story for fixing bugs**
 
 # To Be Fixed in Current Sprint
 ## User Story ID017
@@ -22,6 +22,12 @@ As a moderator, I want to modify the details of my account so that they contain 
 **Known Bugs**
 * When requesting to change a password, the person is not required to enter their old password. 
 * Suggested fix - this could be done on the frontend by getting the username from the token the logged in user has, but requiring them to enter their old password to authenticate access to the endpoint. Could also be done at backend level
+
+## User Story ID003
+As any type of user, I want to be able to login to the purposeful application with my account so that I can access the services available to me.
+
+**Known Bugs**
+- We need to change the endpoint for logging in to be /api/login
 
 ## Task T003
 Design and implement the domain model
