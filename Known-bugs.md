@@ -2,7 +2,13 @@
 As a user, I want to see all the conversations around ideas for which I have expressed interest, so that conversations are organized around it and I can easily continue them.
 
 **Known Bugs**
-* When requesting to delete an idea, users can currently delete any idea given the have acquire the UUID of the specific idea even if it doesn't belong to them.
+* When requesting to delete an idea, users can currently delete any idea given they have the UUID of the specific idea even if it doesn't belong to them.
+
+## User Story ID016
+As a user, I want to be able to modify the details of any idea that I have posted it so that my idea can be changed over time 
+
+**Known Bugs**
+* When requesting to modify an idea, users can currently modify any idea given they have the UUID of the specific idea even if it doesn't belong to them.
 
 ## Task T003
 Design and implement the domain model
