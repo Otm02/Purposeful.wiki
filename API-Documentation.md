@@ -265,6 +265,37 @@ Test that errors are thrown correctly:
 ## Idea
 
 <details>
+<summary> <b>GET:</b> /api/idea/{id} </summary>
+
+#### Description
+Get an idea from the Purposeful App using its id
+
+#### Parameters
+`String id`: the idea's id
+
+#### Return Value
+An `IdeaDTO`
+```json
+{
+    "id": "string",
+    "isPaid": boolean,
+    "isPrivate": boolean,
+    "inProgress": boolean,
+    "title": "string",
+    "purpose": "string",
+    "description": "string",
+    "date": "YYYY-MM-DD",
+    "domains": [domainDTOs],
+    "techs": [techDTOs],
+    "topics": [topicDTOs],
+    "imgUrls": [urlDTOs],
+    "iconUrl": {urlDTO}
+}
+```
+
+</details>
+
+<details>
 <summary> <b> DELETE: </b> /api/idea/{id}</summary>
 
 #### Description
