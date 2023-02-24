@@ -278,18 +278,18 @@ An `IdeaDTO`
 ```json
 {
     "id": "string",
-    "isPaid": boolean,
-    "isPrivate": boolean,
-    "inProgress": boolean,
+    "isPaid": "boolean",
+    "isPrivate": "boolean",
+    "inProgress": "boolean",
     "title": "string",
     "purpose": "string",
     "description": "string",
     "date": "YYYY-MM-DD",
-    "domains": [domainDTOs],
-    "techs": [techDTOs],
-    "topics": [topicDTOs],
-    "imgUrls": [urlDTOs],
-    "iconUrl": {urlDTO}
+    "domains": ["domainDTOs"],
+    "techs": ["techDTOs"],
+    "topics": ["topicDTOs"],
+    "imgUrls": ["urlDTOs"],
+    "iconUrl": {"urlDTO"}
 }
 ```
 
