@@ -1,3 +1,4 @@
+# To Be Fixed in Current Sprint
 ## User Story ID017
 As a user, I want to be able to remove any idea that I have previously posted from the Purposeful application so that it no longer exists
 
@@ -17,7 +18,8 @@ As a user, I want to be able to modify the details of any idea that I have poste
 As a moderator, I want to modify the details of my account so that they contain my updated information
 
 **Known Bugs**
-* When requesting to change a password, the person is not required to enter their old password. This could be done on the frontend by getting the username from the token the logged in user has, but requiring them to enter their old password to authenticate access to the endpoint.
+* When requesting to change a password, the person is not required to enter their old password. 
+* Suggested fix - this could be done on the frontend by getting the username from the token the logged in user has, but requiring them to enter their old password to authenticate access to the endpoint. Could also be done at backend level
 
 ## Task T003
 Design and implement the domain model
