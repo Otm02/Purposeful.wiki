@@ -1,14 +1,23 @@
-## User Story ID036
-As a user, I want to see all the conversations around ideas for which I have expressed interest, so that conversations are organized around it and I can easily continue them.
+## User Story ID017
+As a user, I want to be able to remove any idea that I have previously posted from the Purposeful application so that it no longer exists
 
 **Known Bugs**
 * When requesting to delete an idea, users can currently delete any idea given they have the UUID of the specific idea even if it doesn't belong to them.
+* Suggested fix - add a check in the controller method that the current username of the logged in user matches the owner of the idea
 
 ## User Story ID016
 As a user, I want to be able to modify the details of any idea that I have posted it so that my idea can be changed over time 
 
 **Known Bugs**
-* When requesting to modify an idea, users can currently modify any idea given they have the UUID of the specific idea even if it doesn't belong to them.
+* When requesting to modify an idea, users can currently modify any idea given they have the UUID of the specific idea even if it doesn't belong to them. 
+* Suggested fix - add a check in the controller method that the current username of the logged in user matches the owner of the idea
+
+
+## User Story ID002
+As a moderator, I want to modify the details of my account so that they contain my updated information
+
+**Known Bugs**
+* When requesting to change a password, the person is not required to enter their old password. This could be done on the frontend by getting the username from the token the logged in user has, but requiring them to enter their old password to authenticate access to the endpoint.
 
 ## Task T003
 Design and implement the domain model
@@ -22,3 +31,11 @@ Create the necessary DTO objects to create a new user account
 
 **Known Bugs**
 * It is not really a bug and it is currently working. However, it would be cleaner to move the method `convertToDto` from the util class to the DTO class and make it static. 
+
+# To Be Fixed in Future Sprint
+
+## Security and Authentication
+**Known Bugs**
+* To expose the endpoint for creating a user account, we removed it from the security filter chain. When we build the frontend, we will create an authority called client that will allow the frontend server to send requests to create new accounts, but no one else. 
+
+
