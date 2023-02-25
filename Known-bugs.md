@@ -48,4 +48,7 @@ Create the necessary DTO objects to create a new user account
 **Known Bugs**
 * To expose the endpoint for creating a user account, we removed it from the security filter chain. When we build the frontend, we will create an authority called client that will allow the frontend server to send requests to create new accounts, but no one else. 
 
-
+## Email Verification
+**Known Bugs**
+* Right now, when creating an account or when modifying the email of an account, the email verification process is minimal. The syntax is accurately verified as a first layer of security. An email validation however is not sent to the email.
+* Suggested fix - We can follow this tutorial: https://www.baeldung.com/registration-verify-user-by-email 
