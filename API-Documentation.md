@@ -295,6 +295,56 @@ An `IdeaDTO`
 
 </details>
 
+## Idea
+
+<details>
+<summary> <b>PUT:</b> /api/idea/edit </summary>
+
+#### Description
+Modify an idea from the Purposeful App
+
+#### Parameters
+An `IdeaRequestDTO`
+```json
+{
+    "id": "string",
+    "isPaid": "boolean",
+    "isPrivate": "boolean",
+    "inProgress": "boolean",
+    "title": "string",
+    "purpose": "string",
+    "description": "string",
+    "date": "YYYY-MM-DD",
+    "domains": ["domainIds"],
+    "techs": ["techIds"],
+    "topics": ["topicIds"],
+    "imgUrls": ["urlIds"],
+    "iconUrl": {"urlId"}
+}
+```
+
+#### Return Value
+An `IdeaRequestDTO`
+```json
+{
+    "id": "string",
+    "isPaid": "boolean",
+    "isPrivate": "boolean",
+    "inProgress": "boolean",
+    "title": "string",
+    "purpose": "string",
+    "description": "string",
+    "date": "YYYY-MM-DD",
+    "domains": ["domainIds"],
+    "techs": ["techIds"],
+    "topics": ["topicIds"],
+    "imgUrls": ["urlIds"],
+    "iconUrl": {"urlId"}
+}
+```
+
+</details>
+
 <details>
 <summary> <b> DELETE: </b> /api/idea/{id}</summary>
 
