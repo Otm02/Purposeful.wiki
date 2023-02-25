@@ -9,7 +9,7 @@ Notes For Controllers:
 
 ## Login
 <details> 
-<summary> <b> POST: </b> /login, /login/ </summary>
+<summary> <b> POST: </b> /api/login, /api/login/ </summary>
 
 #### Description
 Login an account to the Purposeful app
@@ -21,9 +21,6 @@ A custom header is required for authentication with the form: "Notifiaction": "B
 A JWT token if the provided username and password matched,
 401 Unauthorized otherwise.
 </details>
-
-<details> 
-<summary> <b> GET: </b> /login/employee (Example from 321) </summary>
 
 #### Description
 Login an employee
