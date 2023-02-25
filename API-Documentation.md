@@ -384,6 +384,67 @@ The newly created reaction DTO
 ```
 </details>
 
+## Domain
+
+<details>
+<summary> <b> DTO </b> </summary>
+
+#### JSON
+
+```json
+{
+    "id": "uuid",
+    "name": "string"
+}
+```
+</details>
+
+## Technology
+
+<details>
+<summary> <b> DTO </b> </summary>
+
+#### JSON
+
+```json
+{
+    "id": "uuid",
+    "name": "string"
+}
+```
+</details>
+
+## Topic
+
+<details>
+<summary> <b> DTO </b> </summary>
+
+#### JSON
+
+```json
+{
+    "id": "uuid",
+    "name": "string"
+}
+```
+</details>
+
+## URL
+
+<details>
+<summary> <b> DTO </b> </summary>
+
+#### JSON
+
+```json
+{
+    "id": "uuid",
+    "url": "string",
+    "presetIcon": "boolean"
+}
+```
+</details>
+
 ## Class Name
 
 <details> 
