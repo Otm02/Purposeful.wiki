@@ -295,7 +295,6 @@ An `IdeaDTO`
 
 </details>
 
-## Idea
 
 <details>
 <summary> <b>PUT:</b> /api/idea/edit </summary>
