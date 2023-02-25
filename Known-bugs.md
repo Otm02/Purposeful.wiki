@@ -33,8 +33,8 @@ As any type of user, I want to be able to login to the purposeful application wi
 Design and implement the domain model
 
 **Known Bugs**
-* The association between `AppUser` and `Role` (`RegularUser`/`Moderator`/`Owner`) is currently bidirectional, but the direction from `AppUser` to `Role` is not maintained and we shouldn't have bidirectional associations. So we should remove that direction and keep the direction from `Role` to `Appuser` (`OneToMany`).
-* After making it unidirectional, we need to add the tag `@OnDelete` to the `OneToMany` to ensure that when an app user is deleted, its role is also deleted.
+* The association between `AppUser` and `Role` (`RegularUser`/`Moderator`/`Owner`) is currently bidirectional, but the direction from `AppUser` to `Role` is not maintained and we shouldn't have bidirectional associations. So we should remove that direction and keep the direction from `Role` to `Appuser` (`ManyToOne`).
+* After making it unidirectional, we need to add the tag `@OnDelete` to the `ManyToOne` to ensure that when an app user is deleted, its role is also deleted.
 
 ## Task T032
 Create the necessary DTO objects to create a new user account
