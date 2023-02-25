@@ -22,6 +22,9 @@ A JWT token if the provided username and password matched,
 401 Unauthorized otherwise.
 </details>
 
+<details> 
+<summary> <b> GET: </b> /login/employee (Example from 321) </summary>
+
 #### Description
 Login an employee
 
