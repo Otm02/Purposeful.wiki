@@ -380,7 +380,7 @@ A response entity with a message instance and the HttpStatus
 ## Reaction
 
 <details> 
-<summary> <b> PUT: </b> /api/reaction/react</summary>
+<summary> <b> PUT: </b> /api/reaction/react, /api/reaction/react/</summary>
 
 #### Description
 React to an idea on the Purposeful App
