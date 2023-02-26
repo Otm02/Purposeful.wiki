@@ -380,26 +380,26 @@ A response entity with a message instance and the HttpStatus
 ## Reaction
 
 <details> 
-<summary> <b> PUT: </b> /api/reaction/react, /api/reaction/react/</summary>
+<summary> <b> POST: </b> /api/reaction, /api/reaction/</summary>
 
 #### Description
 React to an idea on the Purposeful App
 
 #### Parameters
-```reactionDTO```  DTO of the reaction to be added or removed
-* ```Date``` date
+```reactionRequestDTO```  DTO of the request for a reaction to be added or removed
 * ```ReactionType``` reactionType
-* ```String``` ideaId
-* ```String``` userId
+* ```String``` idea_id
+* ```String``` user_id
 
 #### Return Values
 The newly created reaction DTO
 ```json
 { 
+"id" : null
 "date" : "Date",
 "reactionType": "ReactionType" ,
-"ideaId": "String" ,
-"userId": "String" 
+"idea_id": "String" ,
+"user_id": "String" 
 } 
 ```
 </details>
