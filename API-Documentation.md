@@ -295,6 +295,26 @@ An `IdeaDTO`
 
 </details>
 
+<details>
+<summary> <b>POST:</b> /api/idea </summary>
+
+#### Description
+Returns all public criteria with the given search filters.
+
+#### Parameters
+A `SearchFilterDTO`
+```json
+{
+    "domains": "List<String>",
+    "topics": "List<String>",
+    "technologies": "List<String>"
+}
+```
+
+#### Return Value
+An `IdeaDTO` list
+
+</details>
 
 <details>
 <summary> <b>PUT:</b> /api/idea/edit </summary>
