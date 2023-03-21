@@ -18,17 +18,8 @@ Login an account to the Purposeful app
 A custom header is required for authentication with the form: "Authorization": "Base ${base64(username:password)}"
 
 #### Return Values
-An appUserDTO:
-```json
-{
-    "id": "String",
-    "email": "String",
-    "password": "",
-    "firstname": "String",
-    "lastname": "String"
-}
-``` 
-or 401 Unauthorized otherwise.
+A JWT token if the provided username and password matched,
+401 Unauthorized otherwise.
 </details>
 
 <details> 
@@ -41,8 +32,17 @@ Verify that a token is valid, i.e. an user is logged in.
 None, only the custom header is required for authentication with the form: "Authorization": "Bearer token".
 
 #### Return Values
-A JWT token if the provided username and password matched,
-401 Unauthorized otherwise.
+An appUserDTO:
+```json
+{
+    "id": "String",
+    "email": "String",
+    "password": "",
+    "firstname": "String",
+    "lastname": "String"
+}
+``` 
+or 401 Unauthorized otherwise.
 </details>
 
 <details> 
