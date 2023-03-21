@@ -15,7 +15,30 @@ Notes For Controllers:
 Login an account to the Purposeful app
 
 #### Parameters
-A custom header is required for authentication with the form: "Notifiaction": "Base ${base64(username:password)}"
+A custom header is required for authentication with the form: "Authorization": "Base ${base64(username:password)}"
+
+#### Return Values
+An appUserDTO:
+```json
+{
+    "id": "String",
+    "email": "String",
+    "password": "",
+    "firstname": "String",
+    "lastname": "String"
+}
+``` 
+or 401 Unauthorized otherwise.
+</details>
+
+<details> 
+<summary> <b> GET: </b> /api/login, /api/login/ </summary>
+
+#### Description
+Verify that a token is valid, i.e. an user is logged in.
+
+#### Parameters
+None, only the custom header is required for authentication with the form: "Authorization": "Bearer token".
 
 #### Return Values
 A JWT token if the provided username and password matched,
