@@ -460,11 +460,35 @@ Approves a collaboration request
 ```String message```  The message to send with the approval
 ```String additionalInfo```  Required additional contact info
 
-#### Return Values
+#### Return Value
+A `CollaborationResponseDTO`
 ```json
 { 
-"feildname" : "type",
-"secondFeildname": "type" 
+    "id": "string",
+    "message": "string",
+    "additionalContact": "string"
+} 
+```
+
+</details>
+
+<details> 
+<summary> <b> POST: </b> /api/collaborationResponse/decline/{requestId}/{message}/{additionalInfo} </summary>
+
+#### Description
+Declines a collaboration request
+
+#### Parameters
+```String requestId```  The id of the request to decline
+```String message```  The message to send with the rejection
+
+#### Return Value
+A `CollaborationResponseDTO`
+```json
+{ 
+    "id": "string",
+    "message": "string",
+    "additionalContact": "string"
 } 
 ```
 
@@ -483,6 +507,7 @@ Sends a collaboration request
 ```collaborationRequestDTO```  The DTO containing the idea, the message, and the additional contact information
 
 #### Return Values
+A `CollaborationRequestDTO`
 ```json
 { 
 "idea" : "IdeaDTO",
