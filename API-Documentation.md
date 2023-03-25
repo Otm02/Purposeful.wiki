@@ -511,6 +511,26 @@ A `CollaborationResponseDTO`
 ```
 </details>
 
+## CollaborationRequest
+
+<details> 
+<summary> <b> POST: </b> /api/collaborationRequest </summary>
+
+#### Description
+Sends a collaboration request
+
+#### Parameters
+```collaborationRequestDTO```  The DTO containing the idea, the message, and the additional contact information
+
+#### Return Values
+```json
+{ 
+"idea" : "IdeaDTO",
+"message": "String" ,
+"additionalContact": "String" 
+} 
+```
+
 ## Class Name
 
 <details> 
