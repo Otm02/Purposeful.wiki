@@ -427,6 +427,29 @@ The newly created reaction DTO
 ```
 </details>
 
+## CollaborationResponse
+
+<details>
+<summary> <b> GET: </b> /api/collaborationResponse/{ideaId} </summary>
+
+#### Description
+Get a CollaborationResponse from the Purposeful App using the ideaId and associated user (from login)
+
+#### Parameters
+`String ideaId`: the id of the idea associated with the response
+
+#### Return Value
+A `CollaborationResponseDTO`
+```json
+{
+    "id": "string",
+    "message": "string",
+    "additionalContact": "string"
+}
+```
+
+</details>
+
 ## Domain
 
 <details>
