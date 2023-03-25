@@ -531,7 +531,7 @@ Sends a collaboration request
 } 
 ```
 
-## CollaborationRequest
+## CollaborationResponse
 
 <details> 
 <summary> <b> POST: </b> /api/collaborationResponse/approve/{requestId}/{message}/{additionalInfo} </summary>
