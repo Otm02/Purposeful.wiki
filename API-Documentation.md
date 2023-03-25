@@ -447,6 +447,7 @@ A `CollaborationResponseDTO`
     "additionalContact": "string"
 }
 ```
+</details>
 
 <details> 
 <summary> <b> POST: </b> /api/collaborationResponse/approve/{requestId}/{message}/{additionalInfo} </summary>
@@ -489,6 +490,7 @@ Sends a collaboration request
 "additionalContact": "String" 
 } 
 ```
+</details>
 
 ## Domain
 
