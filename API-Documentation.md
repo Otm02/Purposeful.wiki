@@ -448,7 +448,47 @@ A `CollaborationResponseDTO`
 }
 ```
 
+<details> 
+<summary> <b> POST: </b> /api/collaborationResponse/approve/{requestId}/{message}/{additionalInfo} </summary>
+
+#### Description
+Approves a collaboration request
+
+#### Parameters
+```String requestId```  The id of the request to approve
+```String message```  The message to send with the approval
+```String additionalInfo```  Required additional contact info
+
+#### Return Values
+```json
+{ 
+"feildname" : "type",
+"secondFeildname": "type" 
+} 
+```
+
 </details>
+
+
+## CollaborationRequest
+
+<details> 
+<summary> <b> POST: </b> /api/collaborationRequest </summary>
+
+#### Description
+Sends a collaboration request
+
+#### Parameters
+```collaborationRequestDTO```  The DTO containing the idea, the message, and the additional contact information
+
+#### Return Values
+```json
+{ 
+"idea" : "IdeaDTO",
+"message": "String" ,
+"additionalContact": "String" 
+} 
+```
 
 ## Domain
 
@@ -510,47 +550,6 @@ A `CollaborationResponseDTO`
 }
 ```
 </details>
-
-## CollaborationRequest
-
-<details> 
-<summary> <b> POST: </b> /api/collaborationRequest </summary>
-
-#### Description
-Sends a collaboration request
-
-#### Parameters
-```collaborationRequestDTO```  The DTO containing the idea, the message, and the additional contact information
-
-#### Return Values
-```json
-{ 
-"idea" : "IdeaDTO",
-"message": "String" ,
-"additionalContact": "String" 
-} 
-```
-
-## CollaborationResponse
-
-<details> 
-<summary> <b> POST: </b> /api/collaborationResponse/approve/{requestId}/{message}/{additionalInfo} </summary>
-
-#### Description
-Approves a collaboration request
-
-#### Parameters
-```String requestId```  The id of the request to approve
-```String message```  The message to send with the approval
-```String additionalInfo```  Required additional contact info
-
-#### Return Values
-```json
-{ 
-"feildname" : "type",
-"secondFeildname": "type" 
-} 
-```
 
 ## Class Name
 
