@@ -531,6 +531,27 @@ Sends a collaboration request
 } 
 ```
 
+## CollaborationRequest
+
+<details> 
+<summary> <b> POST: </b> /api/collaborationResponse/approve/{requestId}/{message}/{additionalInfo} </summary>
+
+#### Description
+Approves a collaboration request
+
+#### Parameters
+```String requestId```  The id of the request to approve
+```String message```  The message to send with the approval
+```String additionalInfo```  Required additional contact info
+
+#### Return Values
+```json
+{ 
+"feildname" : "type",
+"secondFeildname": "type" 
+} 
+```
+
 ## Class Name
 
 <details> 
@@ -543,11 +564,12 @@ Description of what endpoint does
 ```type parameter```  description of parameter
 
 #### Return Values
-The type the object returns. If its a DTO, specify its feild in json format as below
 ```json
 { 
-"feildname" : "type",
-"secondFeildname": "type" 
+"id": "String",
+"message": "String",
+"additionalContact": "String",
+"status": "Status" 
 } 
 ```
 </details>
