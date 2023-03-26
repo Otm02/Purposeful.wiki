@@ -319,6 +319,37 @@ An `IdeaDTO`
 </details>
 
 <details>
+<summary> <b>GET:</b> /api/idea/user </summary>
+
+#### Description
+Get all created ideas of logged in user from the Purposeful App 
+
+#### Parameters
+N/A
+
+#### Return Value
+An `IdeaDTO`
+```json
+{
+    "id": "string",
+    "isPaid": "boolean",
+    "isPrivate": "boolean",
+    "inProgress": "boolean",
+    "title": "string",
+    "purpose": "string",
+    "description": "string",
+    "date": "YYYY-MM-DD",
+    "domains": ["domainDTOs"],
+    "techs": ["techDTOs"],
+    "topics": ["topicDTOs"],
+    "imgUrls": ["urlDTOs"],
+    "iconUrl": {"urlDTO"}
+}
+```
+
+</details>
+
+<details>
 <summary> <b>POST:</b> /api/idea </summary>
 
 #### Description
