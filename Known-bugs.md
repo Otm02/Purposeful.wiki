@@ -58,3 +58,8 @@ Set up Chakra UI with the Next.js and React.js frontend + Implement the frontend
 **Known Bugs**
 * When the theme is set to dark and a page is loaded, the page is first loaded like light theme and then transitions to dark theme
 
+## CollaborationResponse UI component
+**T246**
+
+**Known Bugs**
+* If there is no response to show, the button to "show response" will appear for a few moments before disappearing.
