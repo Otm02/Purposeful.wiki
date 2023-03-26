@@ -328,9 +328,9 @@ Get all created ideas of logged in user from the Purposeful App
 N/A
 
 #### Return Value
-An `IdeaDTO`
+An ArrayList of `IdeaDTOs`
 ```json
-{
+[{
     "id": "string",
     "isPaid": "boolean",
     "isPrivate": "boolean",
@@ -343,7 +343,7 @@ An `IdeaDTO`
     "techs": ["techDTOs"],
     "topics": ["topicDTOs"],
     "imgUrls": ["urlDTOs"],
-    "iconUrl": {"urlDTO"}
+    "iconUrl": {"urlDTO"}]
 }
 ```
 
