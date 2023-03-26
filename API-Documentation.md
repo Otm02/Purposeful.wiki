@@ -400,6 +400,36 @@ Remove an idea from the Purposeful App using its id
 A response entity with a message instance and the HttpStatus
 </details>
 
+
+<details>
+<summary> <b> GET: </b> /api/idea/user/requests</summary>
+
+#### Description
+Get all ideas that the user provided has requested to collaborate on.
+
+#### Return Value
+List of `IdeaDTO`
+```json
+{
+    "id": "string",
+    "isPaid": "boolean",
+    "isPrivate": "boolean",
+    "inProgress": "boolean",
+    "title": "string",
+    "purpose": "string",
+    "description": "string",
+    "date": "YYYY-MM-DD",
+    "domains": ["domainDTOs"],
+    "techs": ["techDTOs"],
+    "topics": ["topicDTOs"],
+    "imgUrls": ["urlDTOs"],
+    "iconUrl": {"urlDTO"}
+}
+```
+</details>
+
+
+
 ## Reaction
 
 <details> 
@@ -492,7 +522,7 @@ A `CollaborationResponseDTO`
 } 
 ```
 
-</details>
+</details>  
 
 
 ## CollaborationRequest
