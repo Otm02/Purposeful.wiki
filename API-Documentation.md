@@ -367,7 +367,23 @@ A `SearchFilterDTO`
 
 #### Return Value
 An `IdeaDTO` list
-
+```json
+{
+    "id": "string",
+    "isPaid": "boolean",
+    "isPrivate": "boolean",
+    "inProgress": "boolean",
+    "title": "string",
+    "purpose": "string",
+    "description": "string",
+    "date": "YYYY-MM-DD",
+    "domains": ["domainDTOs"],
+    "techs": ["techDTOs"],
+    "topics": ["topicDTOs"],
+    "imgUrls": ["urlDTOs"],
+    "iconUrl": {"urlDTO"}
+}
+```
 </details>
 
 <details>
