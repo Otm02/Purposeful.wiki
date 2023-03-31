@@ -390,7 +390,7 @@ An `IdeaDTO` list
 <summary> <b>POST:</b> /api/idea/create </summary>
 
 #### Description
-Create an idea in the Purposeful App
+Creates an idea in the Purposeful App
 
 #### Parameters
 An `IdeaRequestDTO`
