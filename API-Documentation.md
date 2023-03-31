@@ -396,7 +396,6 @@ Creates an idea in the Purposeful App
 An `IdeaRequestDTO`
 ```json
 {
-    "id": "string",
     "isPaid": "boolean",
     "isPrivate": "boolean",
     "inProgress": "boolean",
@@ -416,7 +415,6 @@ An `IdeaRequestDTO`
 An `IdeaRequestDTO`
 ```json
 {
-    "id": "string",
     "isPaid": "boolean",
     "isPrivate": "boolean",
     "inProgress": "boolean",
