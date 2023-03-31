@@ -387,6 +387,54 @@ An `IdeaDTO` list
 </details>
 
 <details>
+<summary> <b>POST:</b> /api/idea/create </summary>
+
+#### Description
+Create an idea in the Purposeful App
+
+#### Parameters
+An `IdeaRequestDTO`
+```json
+{
+    "id": "string",
+    "isPaid": "boolean",
+    "isPrivate": "boolean",
+    "inProgress": "boolean",
+    "title": "string",
+    "purpose": "string",
+    "description": "string",
+    "date": "YYYY-MM-DD",
+    "domains": ["domainIds"],
+    "techs": ["techIds"],
+    "topics": ["topicIds"],
+    "imgUrls": ["urlIds"],
+    "iconUrl": {"urlId"}
+}
+```
+
+#### Return Value
+An `IdeaRequestDTO`
+```json
+{
+    "id": "string",
+    "isPaid": "boolean",
+    "isPrivate": "boolean",
+    "inProgress": "boolean",
+    "title": "string",
+    "purpose": "string",
+    "description": "string",
+    "date": "YYYY-MM-DD",
+    "domains": ["domainIds"],
+    "techs": ["techIds"],
+    "topics": ["topicIds"],
+    "imgUrls": ["urlIds"],
+    "iconUrl": {"urlId"}
+}
+```
+
+</details>
+
+<details>
 <summary> <b>PUT:</b> /api/idea/edit </summary>
 
 #### Description
