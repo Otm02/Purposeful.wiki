@@ -405,10 +405,31 @@ An `IdeaRequestDTO`
     "domains": ["domainIds"],
     "techs": ["techIds"],
     "topics": ["topicIds"],
-    "imgUrls": ["urlIds"],
-    "iconUrl": {"urlId"}
+    "imgUrls": ["urls"],
+    "iconUrl": {"url"}
 }
 ```
+
+Here is an example of how to create an idea. Replace the Ids of the Domain Topic and Tech with the updated ones you get from the database. 
+
+```json
+{
+    "id": null,
+    "isPaid":true,
+    "isPrivate":true,
+    "inProgress":true,
+    "title":"test_post",
+    "purpose":"testing",
+    "description":"just_a_test",
+    "date":null,
+    "domainIds":["bc672312-198c-47b8-839a-ba8a5ce3f745"],
+    "techIds":["40b47982-a40c-4364-8915-e408bcb6b571"],
+    "topicIds":["981e08dc-89b6-490f-b0e1-99bee9e9b188"],
+    "imgUrls":["https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjAo08bvUmiFOqrYCYh6VeCUQKPzkORdENovFsBGWG7A&s"],
+    "iconUrl":"https://cdn.thecoolist.com/wp-content/uploads/2016/05/Japanese-Cherry-beautiful-tree.jpg"
+}
+```
+
 
 #### Return Value
 An `IdeaRequestDTO`
@@ -423,8 +444,8 @@ An `IdeaRequestDTO`
     "domains": ["domainIds"],
     "techs": ["techIds"],
     "topics": ["topicIds"],
-    "imgUrls": ["urlIds"],
-    "iconUrl": {"urlId"}
+    "imgUrls": ["urls"],
+    "iconUrl": {"url"}
 }
 ```
 
@@ -451,8 +472,8 @@ An `IdeaRequestDTO`
     "domains": ["domainIds"],
     "techs": ["techIds"],
     "topics": ["topicIds"],
-    "imgUrls": ["urlIds"],
-    "iconUrl": {"urlId"}
+    "imgUrls": ["urls"],
+    "iconUrl": {"url"}
 }
 ```
 
@@ -471,8 +492,8 @@ An `IdeaRequestDTO`
     "domains": ["domainIds"],
     "techs": ["techIds"],
     "topics": ["topicIds"],
-    "imgUrls": ["urlIds"],
-    "iconUrl": {"urlId"}
+    "imgUrls": ["urls"],
+    "iconUrl": {"url"}
 }
 ```
 
