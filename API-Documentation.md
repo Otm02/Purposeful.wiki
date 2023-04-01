@@ -592,15 +592,22 @@ A `CollaborationResponseDTO`
 </details>
 
 <details> 
-<summary> <b> POST: </b> /api/collaborationResponse/approve/{requestId}/{message}/{additionalInfo} </summary>
+<summary> <b> POST: </b> /api/collaborationResponse/approve </summary>
 
 #### Description
 Approves a collaboration request
 
 #### Parameters
-```String requestId```  The id of the request to approve
-```String message```  The message to send with the approval
-```String additionalInfo```  Required additional contact info
+A `collaborationResponseInformationDTO`. 
+
+```json
+{ 
+    "collaborationRequestId": "string",
+    "message": "string",
+    "additionalContact": "string"
+} 
+```
+
 
 #### Return Value
 A `CollaborationResponseDTO`
@@ -615,15 +622,20 @@ A `CollaborationResponseDTO`
 </details>
 
 <details> 
-<summary> <b> POST: </b> /api/collaborationResponse/decline/{requestId}/{message}/{additionalInfo} </summary>
+<summary> <b> POST: </b> /api/collaborationResponse/decline </summary>
 
 #### Description
 Declines a collaboration request
 
 #### Parameters
-```String requestId```  The id of the request to decline
-```String message```  The message to send with the rejection
+A `CollaborationResponseDTO`
+```json
+{ 
+    "id": "string",
+    "message": "string",
 
+} 
+```
 #### Return Value
 A `CollaborationResponseDTO`
 ```json
