@@ -437,17 +437,19 @@ Here is an example of how to create an idea. Replace the Ids of the Domain Topic
 An `IdeaRequestDTO`
 ```json
 {
-    "isPaid": "boolean",
-    "isPrivate": "boolean",
-    "inProgress": "boolean",
-    "title": "string",
-    "purpose": "string",
-    "description": "string",
-    "domains": ["domainIds"],
-    "techs": ["techIds"],
-    "topics": ["topicIds"],
-    "imgUrls": ["urls"],
-    "iconUrl": {"url"}
+    "id": "a323bdw2-sad8-mte9-n2k3-3nr920mds9d8",
+    "isPaid":true,
+    "isPrivate":true,
+    "inProgress":true,
+    "title":"test_post",
+    "purpose":"testing",
+    "description":"just_a_test",
+    "date":null,
+    "domainIds":["bc672312-198c-47b8-839a-ba8a5ce3f745"],
+    "techIds":["40b47982-a40c-4364-8915-e408bcb6b571"],
+    "topicIds":["981e08dc-89b6-490f-b0e1-99bee9e9b188"],
+    "imgUrls":["https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjAo08bvUmiFOqrYCYh6VeCUQKPzkORdENovFsBGWG7A&s"],
+    "iconUrl":"https://cdn.thecoolist.com/wp-content/uploads/2016/05/Japanese-Cherry-beautiful-tree.jpg"
 }
 ```
 
