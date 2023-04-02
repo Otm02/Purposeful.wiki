@@ -664,7 +664,7 @@ Sends a collaboration request
 A `CollaborationRequestDTO`
 ```json
 { 
-"idea" : "IdeaDTO",
+"ideaId" : "String",
 "message": "String" ,
 "additionalContact": "String" 
 } 
