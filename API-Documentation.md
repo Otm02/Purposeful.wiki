@@ -660,14 +660,24 @@ Sends a collaboration request
 #### Parameters
 ```collaborationRequestDTO```  The DTO containing the idea, the message, and the additional contact information
 
-#### Return Values
-A `CollaborationRequestDTO`
 ```json
 { 
 "ideaId" : "String",
 "message": "String" ,
 "additionalContact": "String" 
 } 
+```
+
+#### Return Values
+A `CollaborationRequestDTO`
+```json
+{
+    "id": "String",
+    "ideaId": "String",
+    "message": "String",
+    "additionalContact": "String",
+    "hasResponse": "boolean"
+}
 ```
 </details>
 
