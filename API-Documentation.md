@@ -396,15 +396,17 @@ Creates an idea in the Purposeful App
 An `IdeaRequestDTO`
 ```json
 {
+    "id": null,
     "isPaid": "boolean",
     "isPrivate": "boolean",
     "inProgress": "boolean",
+    "date": null,
     "title": "string",
     "purpose": "string",
     "description": "string",
-    "domains": ["domainIds"],
-    "techs": ["techIds"],
-    "topics": ["topicIds"],
+    "domainIds": ["domainId1","domainId2"],
+    "techIds": ["techIds"],
+    "topicIds": ["topicIds"],
     "imgUrls": ["urls"],
     "iconUrl": {"url"}
 }
