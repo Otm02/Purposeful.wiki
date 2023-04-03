@@ -92,6 +92,8 @@ By clicking on the "View Collaboration Requests" button on an idea's card the us
 # My Interests
 ![Screenshot 2023-04-02 at 11 05 57 PM](https://user-images.githubusercontent.com/72216366/229402251-28b22fb7-babf-423f-ab2a-babb3b0ee318.png)
 
-This page displays all the ideas the user previously expressed interest in. It is accessible at all times by clicking the "Idea">"My Interests" button in the task bar. The user can research any ideas using the search bar and can view each idea's details by clicking on their corresponding card. 
+This page displays all the ideas the user previously expressed interest in. It is accessible at all times by clicking the "Idea">"My Interests" button in the taskbar. The user can research any ideas using the search bar and can view each idea's details by clicking on their corresponding card. 
 
-
+If the user that created the idea responded by either accepting or declining the request, the user can view a "View Response" button on the idea's card as shown in the following screenshot. By clicking it, the user will either see the request was approved with the message sent by the idea creator or that the request was declined.
+![Screenshot 2023-04-02 at 11 14 54 PM](https://user-images.githubusercontent.com/72216366/229403301-061bd56b-590d-4e3f-9c2e-2f22cf719e95.png)
+![Screenshot 2023-04-02 at 11 16 03 PM](https://user-images.githubusercontent.com/72216366/229403426-cb02d124-f1ad-41db-9239-7c796d97e998.png)
