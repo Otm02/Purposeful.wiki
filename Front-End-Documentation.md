@@ -20,11 +20,20 @@ One important aspect of the register page is that it ensures that each user can 
 
 # Home page
 
+
 After pressing the Login Page, the user is redirected to the Home page. This page is accessible at all times by clicking on the "Home" button in the taskbar.
 
-The home page of the website displays all of the ideas submitted by users on the platform in a card format that follows each other. Users can browse and research the ideas by scrolling through the home page or using the filtering options located on the left-hand side of the screen. These filters allow users to refine their search based on the domain, topics, and technologies associated with each idea.
+The home page of the website displays all of the ideas submitted by users on the platform in a card format that follows each other in a vertical matter. Users can browse and research the ideas by scrolling through the home page or using the filtering options located on the left-hand side of the screen. These filters allow users to refine their search based on the domain, topics, and technologies associated with each idea.
 
 When a user clicks on an idea card, a new window is displayed that provides more detailed information about the idea. From this window, users can choose to close the window and return to the home page, show their appreciation for the idea by clicking the "High Five" button, or send a collaboration request to the idea's creator if they are interested in working together on the project. Overall, the home page provides users with a rich and dynamic interface for exploring and engaging with the ideas submitted by other users on the platform.
+
+# Modify Account page
+
+![Screenshot 2023-04-02 at 10 46 00 PM](https://user-images.githubusercontent.com/72216366/229399959-7990dacb-a4cb-4698-874a-cebad72d12ba.png)
+
+The modify account page is accessible from the home page by clicking on the user's profile picture and then selecting the "Account" option. This action redirects the user to the modify account page, where they can edit and update their personal information. The page contains fields for the user's name, last name, and password.
+
+If the user enters the same information in these fields as their current account attributes, the modify button is not clickable. The fields are automatically populated with the user's current attributes, making it easy for them to verify and update their personal information. The modify account page is a convenient and efficient way for users to keep their personal information up to date on the platform.
 
 
 # Create Idea
