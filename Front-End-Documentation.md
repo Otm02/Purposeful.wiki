@@ -13,4 +13,6 @@ In addition, if a user attempts to access any other page of the website from the
 # Register Page
 
 ![Screenshot 2023-04-02 at 9 48 24 PM](https://user-images.githubusercontent.com/72216366/229393709-f4a61d6a-0213-4da6-ad92-85e192f82162.png)
-![Screenshot 2023-04-02 at 10 02 38 PM](https://user-images.githubusercontent.com/72216366/229395155-c6a193b4-2812-4c8f-8aa6-d482b2c41da8.png)
+
+
+![Screenshot 2023-04-02 at 10 05 03 PM](https://user-images.githubusercontent.com/72216366/229395447-5a764812-c611-4f70-a3ee-9149cbb0f13d.png)
