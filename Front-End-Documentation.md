@@ -14,5 +14,6 @@ In addition, if a user attempts to access any other page of the website from the
 
 ![Screenshot 2023-04-02 at 9 48 24 PM](https://user-images.githubusercontent.com/72216366/229393709-f4a61d6a-0213-4da6-ad92-85e192f82162.png)
 
-
+This page allows users to create a new account. Similar to the login page, if any required fields on the registration page are left empty, an error message will appear under the empty fields, prompting the user to fill them in. Additionally, if a user tries to access any other page of the website from the toolbar without first registering, they will be redirected back to the login page.
+One important aspect of the register page is that it ensures that each user can only have one account associated with their email address. If a user attempts to register with an email address that has already been used to create an account, an error message will appear, indicating that the registration cannot be completed as shown in the following screenshot. This helps to prevent duplicate accounts and maintain the integrity of user data.
 ![Screenshot 2023-04-02 at 10 05 03 PM](https://user-images.githubusercontent.com/72216366/229395447-5a764812-c611-4f70-a3ee-9149cbb0f13d.png)
