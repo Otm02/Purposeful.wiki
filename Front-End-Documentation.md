@@ -28,4 +28,18 @@ Users can also indicate whether the idea is already in progress and whether it i
 ![Screenshot 2023-04-02 at 10 18 50 PM](https://user-images.githubusercontent.com/72216366/229396818-c8dc54b7-2b54-4332-bfea-d704f01d1981.png)
 
 # View and Edit My Idea(s)
+## View Ideas
+The "View My Ideas" page displays all of the ideas that the user has created on the platform. Each idea is represented as a card that contains information about the idea, such as its title, purpose, and its associated image.
 
+One of the key features of the View My Ideas page is the ability for users to modify their existing ideas by clicking on the brown "Edit" button located in the top right corner of each idea card. This redirects the user to the "Modify Idea" page explained in one of the following subsections.
+
+Additionally, each Idea card also includes a "View Collaboration Requests" button, which allows users to see if other users have requested to collaborate on any of their ideas. 
+
+![Screenshot 2023-04-02 at 10 24 43 PM](https://user-images.githubusercontent.com/72216366/229397493-a3335cfb-5d5c-4186-bd68-4ce71c3e0a51.png)
+
+![Screenshot 2023-04-02 at 10 25 00 PM](https://user-images.githubusercontent.com/72216366/229397540-b4ad528b-3425-45e1-a840-ca3d0ed32324.png)
+
+## Edit Ideas
+![Screenshot 2023-04-02 at 10 25 25 PM](https://user-images.githubusercontent.com/72216366/229397586-9e0878f5-3e81-48cb-88fb-32e2ee14dd8c.png)
+
+## View Collaboration Requests
