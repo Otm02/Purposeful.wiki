@@ -18,10 +18,19 @@ This page allows users to create a new account. Similar to the login page, if an
 One important aspect of the register page is that it ensures that each user can only have one account associated with their email address. If a user attempts to register with an email address that has already been used to create an account, an error message will appear, indicating that the registration cannot be completed as shown in the following screenshot. This helps to prevent duplicate accounts and maintain the integrity of user data.
 ![Screenshot 2023-04-02 at 10 05 03 PM](https://user-images.githubusercontent.com/72216366/229395447-5a764812-c611-4f70-a3ee-9149cbb0f13d.png)
 
+# Home page
+
+After pressing the Login Page, the user is redirected to the Home page. This page is accessible at all times by clicking on the "Home" button in the taskbar.
+
+The home page of the website displays all of the ideas submitted by users on the platform in a card format that follows each other. Users can browse and research the ideas by scrolling through the home page or using the filtering options located on the left-hand side of the screen. These filters allow users to refine their search based on the domain, topics, and technologies associated with each idea.
+
+When a user clicks on an idea card, a new window is displayed that provides more detailed information about the idea. From this window, users can choose to close the window and return to the home page, show their appreciation for the idea by clicking the "High Five" button, or send a collaboration request to the idea's creator if they are interested in working together on the project. Overall, the home page provides users with a rich and dynamic interface for exploring and engaging with the ideas submitted by other users on the platform.
+
+
 # Create Idea
 ![Screenshot 2023-04-02 at 10 16 00 PM](https://user-images.githubusercontent.com/72216366/229396527-01acd6d4-7ceb-4c3b-9edd-3bcaf5553063.png)
 
-The create idea page on a website is a form that allows users to submit their own ideas and concepts to the website's platform. The page contains several fields that users can fill out, including a title for the idea, a description of the idea, and its intended purpose. Additionally, users can indicate whether the idea is paid or not, and whether it is private and should not be displayed on the website's homepage.
+The create idea page is a form that allows users to submit their own ideas and concepts to the website's platform. It is accessible at all times by clicking on the "Ideas">"Create Idea" button in the taskbar The page contains several fields that users can fill out, including a title for the idea, a description of the idea, and its intended purpose. Additionally, users can indicate whether the idea is paid or not, and whether it is private and should not be displayed on the website's homepage.
 
 Users can also indicate whether the idea is already in progress and whether it is related to specific domains (software is the only domain for now), skills or topics. In order to make the idea more visually appealing, users can include URLs to images that illustrate their idea. The following screenshot illustrates an example of how to fill each field of that page:
 
@@ -29,7 +38,7 @@ Users can also indicate whether the idea is already in progress and whether it i
 
 # View and Edit My Idea(s)
 ## View Ideas
-The "View My Ideas" page displays all of the ideas that the user has created on the platform. Each idea is represented as a card that contains information about the idea, such as its title, purpose, and its associated image.
+The "View My Ideas" page displays all of the ideas that the user has created on the platform. It is accessible at all times by clicking on the "Idea">"My Ideas" button in the taskbar. Each idea is represented as a card that contains information about the idea, such as its title, purpose, and its associated image.
 
 One of the key features of the View My Ideas page is the ability for users to modify their existing ideas by clicking on the brown "Edit" button located in the top right corner of each idea card. This redirects the user to the "Modify Idea" page explained in one of the following subsections.
 
