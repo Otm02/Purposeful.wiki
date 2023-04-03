@@ -27,6 +27,10 @@ The home page of the website displays all of the ideas submitted by users on the
 
 When a user clicks on an idea card, a new window is displayed that provides more detailed information about the idea. From this window, users can choose to close the window and return to the home page, show their appreciation for the idea by clicking the "High Five" button, or send a collaboration request to the idea's creator if they are interested in working together on the project. Overall, the home page provides users with a rich and dynamic interface for exploring and engaging with the ideas submitted by other users on the platform.
 
+On the top right corner of the home page, the user can click their account's profile picture to display a small menu allowing them to log out or access a page to modify their account information. This menu is shown on the following screenshot:
+
+![Screenshot 2023-04-02 at 10 50 41 PM](https://user-images.githubusercontent.com/72216366/229400562-74a823f5-dfe6-4ede-b588-60d7414019bf.png)
+
 # Modify Account page
 
 ![Screenshot 2023-04-02 at 10 46 00 PM](https://user-images.githubusercontent.com/72216366/229399959-7990dacb-a4cb-4698-874a-cebad72d12ba.png)
