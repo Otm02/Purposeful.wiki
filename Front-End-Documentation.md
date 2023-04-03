@@ -9,3 +9,8 @@ In order to ensure that only authorized users are able to log in, the login page
 In addition, if a user attempts to access any other page of the website from the taskbar without first logging in, they will be automatically redirected back to the login page. This helps to ensure that unauthorized users cannot access restricted content or features. If a user enters incorrect login credentials, an error message will appear on the following page or screenshot, indicating that the login attempt has failed as shown in the following screenshot:
 
 ![Screenshot 2023-04-02 at 9 43 20 PM](https://user-images.githubusercontent.com/72216366/229393290-e57d3f1b-8ef4-407c-8ec2-8022030b3f10.png)
+
+# Register Page
+
+![Screenshot 2023-04-02 at 9 48 24 PM](https://user-images.githubusercontent.com/72216366/229393709-f4a61d6a-0213-4da6-ad92-85e192f82162.png)
+![Screenshot 2023-04-02 at 10 02 38 PM](https://user-images.githubusercontent.com/72216366/229395155-c6a193b4-2812-4c8f-8aa6-d482b2c41da8.png)
