@@ -1,0 +1,11 @@
+# Introduction
+This GitHub page contains a collection of screenshots showcasing the front-end interface of the Purposeful website application. Each screenshot is accompanied by an explanation that highlights the key features and functionality of the user interface. By browsing through these screenshots and reading the accompanying descriptions, users can gain a better understanding of how the front-end of the application or website works and what kind of user experience it offers.
+
+# Login Page
+![Screenshot 2023-04-02 at 9 41 59 PM](https://user-images.githubusercontent.com/72216366/229393159-d1ab73f8-baca-49df-8923-b33f10ce9c80.png)
+
+In order to ensure that only authorized users are able to log in, the login page includes two fields for users to enter their login credentials, such as their username and password. If a user attempts to submit the login form without filling out all the required fields, an error message will appear below the empty fields, prompting the user to fill them in and the "Login" button cannot be pressed.
+
+In addition, if a user attempts to access any other page of the website from the taskbar without first logging in, they will be automatically redirected back to the login page. This helps to ensure that unauthorized users cannot access restricted content or features. If a user enters incorrect login credentials, an error message will appear on the following page or screenshot, indicating that the login attempt has failed as shown in the following screenshot:
+
+![Screenshot 2023-04-02 at 9 43 20 PM](https://user-images.githubusercontent.com/72216366/229393290-e57d3f1b-8ef4-407c-8ec2-8022030b3f10.png)
