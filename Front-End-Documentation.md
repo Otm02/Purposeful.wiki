@@ -16,18 +16,33 @@ In addition, if a user attempts to access any other page of the website from the
 
 This page allows users to create a new account. Similar to the login page, if any required fields on the registration page are left empty, an error message will appear under the empty fields, prompting the user to fill them in. Additionally, if a user tries to access any other page of the website from the toolbar without first registering, they will be redirected back to the login page.
 One important aspect of the register page is that it ensures that each user can only have one account associated with their email address. If a user attempts to register with an email address that has already been used to create an account, an error message will appear, indicating that the registration cannot be completed as shown in the following screenshot. This helps to prevent duplicate accounts and maintain the integrity of user data.
-![Screenshot 2023-04-02 at 10 05 03 PM](https://user-images.githubusercontent.com/72216366/229395447-5a764812-c611-4f70-a3ee-9149cbb0f13d.png)
+![Screenshot 2023-04-02 at 10 53 51 PM](https://user-images.githubusercontent.com/72216366/229400896-1839782e-ca13-49be-adc7-c6ff8178139f.png)
+
 
 # Home page
-
+![Screenshot 2023-04-02 at 10 54 45 PM](https://user-images.githubusercontent.com/72216366/229401034-ba892904-9b27-4835-8c8e-e1da61801837.png)
 
 After pressing the Login Page, the user is redirected to the Home page. This page is accessible at all times by clicking on the "Home" button in the taskbar.
 
-The home page of the website displays all of the ideas submitted by users on the platform in a card format that follows each other in a vertical matter. Users can browse and research the ideas by scrolling through the home page or using the filtering options located on the left-hand side of the screen. These filters allow users to refine their search based on the domain, topics, and technologies associated with each idea.
+## Navigate the Home page and apply filters
+The home page of the website displays all of the ideas submitted by users on the platform in a card format that follows each other in a vertical matter. Users can browse and research the ideas by scrolling through the home page or using the filtering options located on the left-hand side of the screen. These filters allow users to refine their search based on the domain, topics, and technologies associated with each idea. An example of filter selection is shown in the following screenshot.
+![Screenshot 2023-04-02 at 10 55 40 PM](https://user-images.githubusercontent.com/72216366/229401100-000427be-9ffe-437b-9903-8ba528de04d7.png)
 
-When a user clicks on an idea card, a new window is displayed that provides more detailed information about the idea. From this window, users can choose to close the window and return to the home page, show their appreciation for the idea by clicking the "High Five" button, or send a collaboration request to the idea's creator if they are interested in working together on the project. Overall, the home page provides users with a rich and dynamic interface for exploring and engaging with the ideas submitted by other users on the platform.
+Before applying this filter, all ideas in the system are shown on the home page. Note that here only two ideas are saved in the system, the operating system one does not have Python as its technology attribute while the machine learning one does. The result of applying the filter is shown in the following screenshot:
+![Screenshot 2023-04-02 at 10 57 42 PM](https://user-images.githubusercontent.com/72216366/229401322-29f51e4f-5b48-4b7f-9bca-dc87b21deef1.png)
 
-On the top right corner of the home page, the user can click their account's profile picture to display a small menu allowing them to log out or access a page to modify their account information. This menu is shown on the following screenshot:
+![Screenshot 2023-04-02 at 10 58 03 PM](https://user-images.githubusercontent.com/72216366/229401359-4dad7bc0-47d8-4692-adba-eaaff2b6800d.png)
+
+## High Five Ideas and Send Collaboration Requests
+When a user clicks on an idea card, a new window is displayed that provides more detailed information about the idea as shown in the above screenshot. From this window, users can either choose to close the window and return to the home page, show their appreciation for the idea by clicking the "High Five" button, or send a collaboration request to the idea's creator if they are interested in working together on the project. If the user chooses to click on "Send Collaboration Request", a window appears asking the user if they want to provide a specific message and their contact information to the user that created the idea. This is shown in the following screenshot:
+
+![Screenshot 2023-04-02 at 11 00 22 PM](https://user-images.githubusercontent.com/72216366/229401598-06127693-6eb3-43fa-a193-251dc947b95c.png)
+
+If the user tries to send a collaboration request to the same idea again, an error message is shown as illustrated by the following screenshot:
+![Screenshot 2023-04-02 at 11 03 07 PM](https://user-images.githubusercontent.com/72216366/229401902-1fa4fe40-b9dd-4e0b-b4fa-91f640f11b2b.png)
+
+
+On the top right corner of the home page, the user can click their account's profile picture to display a small menu allowing them to log out or access a page to modify their account information. This menu is shown in the following screenshot:
 
 ![Screenshot 2023-04-02 at 10 50 41 PM](https://user-images.githubusercontent.com/72216366/229400562-74a823f5-dfe6-4ede-b588-60d7414019bf.png)
 
