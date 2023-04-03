@@ -31,17 +31,16 @@ The home page of the website displays all of the ideas submitted by users on the
 Before applying this filter, all ideas in the system are shown on the home page. Note that here only two ideas are saved in the system, the operating system one does not have Python as its technology attribute while the machine learning one does. The result of applying the filter is shown in the following screenshot:
 ![Screenshot 2023-04-02 at 10 57 42 PM](https://user-images.githubusercontent.com/72216366/229401322-29f51e4f-5b48-4b7f-9bca-dc87b21deef1.png)
 
+## View Idea details, High Five and Send Collaboration Requests
 ![Screenshot 2023-04-02 at 10 58 03 PM](https://user-images.githubusercontent.com/72216366/229401359-4dad7bc0-47d8-4692-adba-eaaff2b6800d.png)
 
-## High Five Ideas and Send Collaboration Requests
 When a user clicks on an idea card, a new window is displayed that provides more detailed information about the idea as shown in the above screenshot. From this window, users can either choose to close the window and return to the home page, show their appreciation for the idea by clicking the "High Five" button, or send a collaboration request to the idea's creator if they are interested in working together on the project. If the user chooses to click on "Send Collaboration Request", a window appears asking the user if they want to provide a specific message and their contact information to the user that created the idea. This is shown in the following screenshot:
-
-![Screenshot 2023-04-02 at 11 00 22 PM](https://user-images.githubusercontent.com/72216366/229401598-06127693-6eb3-43fa-a193-251dc947b95c.png)
+![Screenshot 2023-04-02 at 10 59 20 PM](https://user-images.githubusercontent.com/72216366/229402019-72b4e7f6-3fad-4b8c-a2d8-1f6cb0fb5f19.png)
 
 If the user tries to send a collaboration request to the same idea again, an error message is shown as illustrated by the following screenshot:
 ![Screenshot 2023-04-02 at 11 03 07 PM](https://user-images.githubusercontent.com/72216366/229401902-1fa4fe40-b9dd-4e0b-b4fa-91f640f11b2b.png)
 
-
+## Log Out
 On the top right corner of the home page, the user can click their account's profile picture to display a small menu allowing them to log out or access a page to modify their account information. This menu is shown in the following screenshot:
 
 ![Screenshot 2023-04-02 at 10 50 41 PM](https://user-images.githubusercontent.com/72216366/229400562-74a823f5-dfe6-4ede-b588-60d7414019bf.png)
