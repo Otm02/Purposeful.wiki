@@ -83,6 +83,12 @@ When the user presses the brown "Edit" button on each idea card, they are redire
 
 ## View Collaboration Requests
 
+![Screenshot 2023-04-02 at 11 09 41 PM](https://user-images.githubusercontent.com/72216366/229402943-5eaae39c-ff41-4202-b778-cdeb302e04c5.png)
+
+By clicking on the "View Collaboration Requests" button on an idea's card the user can then view all requests sent by other users to collaborate on their ideas. With eahc request is shown the message and the additional contact that was added by the users with their requests.  The user can then Accept or Decline a request by clicking on the "Accept" or "Decline" buttons respectively. If the user clicks "Accept" a window appears so they can send a message to the interested user as shown in the following screenshot:
+![Screenshot 2023-04-02 at 11 12 57 PM](https://user-images.githubusercontent.com/72216366/229403090-dfab757b-577c-4618-808a-2a453d9f4d2a.png)
+
+
 # My Interests
 ![Screenshot 2023-04-02 at 11 05 57 PM](https://user-images.githubusercontent.com/72216366/229402251-28b22fb7-babf-423f-ab2a-babb3b0ee318.png)
 
