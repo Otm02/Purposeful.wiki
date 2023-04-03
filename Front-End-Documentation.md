@@ -40,11 +40,12 @@ When a user clicks on an idea card, a new window is displayed that provides more
 If the user tries to send a collaboration request to the same idea again, an error message is shown as illustrated by the following screenshot:
 ![Screenshot 2023-04-02 at 11 03 07 PM](https://user-images.githubusercontent.com/72216366/229401902-1fa4fe40-b9dd-4e0b-b4fa-91f640f11b2b.png)
 
-## Log Out
+## Log Out and Dark mode
 On the top right corner of the home page, the user can click their account's profile picture to display a small menu allowing them to log out or access a page to modify their account information. This menu is shown in the following screenshot:
 
 ![Screenshot 2023-04-02 at 10 50 41 PM](https://user-images.githubusercontent.com/72216366/229400562-74a823f5-dfe6-4ede-b588-60d7414019bf.png)
 
+The user can also click on the Sun/Moon logo to switch between Light and Dark mode accordingly.
 # Modify Account page
 
 ![Screenshot 2023-04-02 at 10 46 00 PM](https://user-images.githubusercontent.com/72216366/229399959-7990dacb-a4cb-4698-874a-cebad72d12ba.png)
@@ -81,3 +82,10 @@ When the user presses the brown "Edit" button on each idea card, they are redire
 ![Screenshot 2023-04-02 at 10 25 25 PM](https://user-images.githubusercontent.com/72216366/229397586-9e0878f5-3e81-48cb-88fb-32e2ee14dd8c.png)
 
 ## View Collaboration Requests
+
+# My Interests
+![Screenshot 2023-04-02 at 11 05 57 PM](https://user-images.githubusercontent.com/72216366/229402251-28b22fb7-babf-423f-ab2a-babb3b0ee318.png)
+
+This page displays all the ideas the user previously expressed interest in. It is accessible at all times by clicking the "Idea">"My Interests" button in the task bar. The user can research any ideas using the search bar and can view each idea's details by clicking on their corresponding card. 
+
+
