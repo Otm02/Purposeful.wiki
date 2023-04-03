@@ -63,3 +63,9 @@ Set up Chakra UI with the Next.js and React.js frontend + Implement the frontend
 
 **Known Bugs**
 * If there is no response to show, the button to "show response" will appear for a few moments before disappearing.
+
+## Creating and Modifying Ideas
+**T195 + T99**
+
+**Known Bugs**
+* Sometimes either the domains, or the topics, or the technologies will fail to load when the page is loaded, and the page needs to be refreshed.
